@@ -2,3 +2,4 @@ C:\Users\Ataja Great\Documents\com313\Start\NumbersDates\FormatNumbers\obj\Debug
 C:\Users\Ataja Great\Documents\com313\Start\NumbersDates\FormatNumbers\obj\Debug\net6.0\FormatNumbers.AssemblyInfoInputs.cache
 C:\Users\Ataja Great\Documents\com313\Start\NumbersDates\FormatNumbers\obj\Debug\net6.0\FormatNumbers.AssemblyInfo.cs
 C:\Users\Ataja Great\Documents\com313\Start\NumbersDates\FormatNumbers\obj\Debug\net6.0\FormatNumbers.csproj.CoreCompileInputs.cache
+C:\Users\Ataja Great\Documents\com313\Start\NumbersDates\FormatNumbers\obj\Debug\net6.0\FormatNumbers.sourcelink.json
